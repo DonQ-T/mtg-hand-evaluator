@@ -1,0 +1,280 @@
+name,type_line,cmc,colors,color_identity,mana_cost,is_creature,is_land,is_spell,num_card_colors
+"Delney, Streetwise Lookout",Legendary Creature — Human Scout,3.0,['W'],['W'],{2}{W},1,0,0,1
+Gleaming Geardrake,Artifact Creature — Drake,2.0,"['R', 'U']","['R', 'U']",{U}{R},1,0,0,2
+"Etrata, Deadly Fugitive",Legendary Creature — Vampire Assassin,3.0,"['B', 'U']","['B', 'U']",{1}{U}{B},1,0,0,2
+Archdruid's Charm,Instant,3.0,['G'],['G'],{G}{G}{G},0,0,1,1
+"Kylox, Visionary Inventor",Legendary Creature — Lizard Artificer,7.0,"['R', 'U']","['R', 'U']",{5}{U}{R},1,0,0,2
+"Melek, Reforged Researcher",Legendary Creature — Weird Detective,5.0,"['R', 'U']","['R', 'U']",{3}{U}{R},1,0,0,2
+Deadly Cover-Up,Sorcery,5.0,['B'],['B'],{3}{B}{B},0,0,1,1
+Rot Farm Mortipede,Creature — Insect,4.0,['B'],['B'],{3}{B},1,0,0,1
+"Niv-Mizzet, Guildpact",Legendary Creature — Dragon Avatar,5.0,"['B', 'G', 'R', 'U', 'W']","['B', 'G', 'R', 'U', 'W']",{W}{U}{B}{R}{G},1,0,0,5
+Topiary Panther,Creature — Plant Cat,6.0,['G'],['G'],{4}{G}{G},1,0,0,1
+Coveted Falcon,Artifact Creature — Bird,3.0,['U'],['U'],{1}{U}{U},1,0,0,1
+Neighborhood Guardian,Creature — Unicorn,2.0,['W'],['W'],{1}{W},1,0,0,1
+Drag the Canal,Instant,2.0,"['B', 'U']","['B', 'U']",{U}{B},0,0,1,2
+Due Diligence,Enchantment — Aura,3.0,['W'],['W'],{2}{W},0,0,1,1
+Vein Ripper,Creature — Vampire Assassin,6.0,['B'],['B'],{3}{B}{B}{B},1,0,0,1
+Lumbering Laundry,Artifact Creature — Golem,5.0,[],[],{5},1,0,0,0
+Innocent Bystander,Creature — Goblin Citizen,2.0,['R'],['R'],{1}{R},1,0,0,1
+Case of the Gateway Express,Enchantment — Case,2.0,['W'],['W'],{1}{W},0,0,1,1
+"Tolsimir, Midnight's Light",Legendary Creature — Elf Scout,5.0,"['G', 'W']","['G', 'W']",{2}{G}{W}{W},1,0,0,2
+Case of the Locked Hothouse,Enchantment — Case,4.0,['G'],['G'],{3}{G},0,0,1,1
+Conspiracy Unraveler,Creature — Sphinx Detective,7.0,['U'],['U'],{5}{U}{U},1,0,0,1
+Kraul Whipcracker,Creature — Insect Assassin,2.0,"['B', 'G']","['B', 'G']",{B}{G},1,0,0,2
+Novice Inspector,Creature — Human Detective,1.0,['W'],['W'],{W},1,0,0,1
+Ill-Timed Explosion,Sorcery,4.0,"['R', 'U']","['R', 'U']",{2}{U}{R},0,0,1,2
+Sudden Setback,Instant,4.0,['U'],['U'],{2}{U}{U},0,0,1,1
+Insidious Roots,Enchantment,2.0,"['B', 'G']","['B', 'G']",{B}{G},0,0,1,2
+Repeat Offender,Creature — Human Assassin,2.0,['B'],['B'],{1}{B},1,0,0,1
+Cryptic Coat,Artifact — Equipment,3.0,['U'],['U'],{2}{U},0,0,1,1
+Incinerator of the Guilty,Creature — Dragon,6.0,['R'],['R'],{4}{R}{R},1,0,0,1
+Case of the Gorgon's Kiss,Enchantment — Case,1.0,['B'],['B'],{B},0,0,1,1
+Underground Mortuary,Land — Swamp Forest,0.0,[],"['B', 'G']",,0,1,0,0
+Shady Informant,Creature — Ogre Rogue,5.0,"['B', 'R']","['B', 'R']",{3}{B}{R},1,0,0,2
+Toxin Analysis,Instant,1.0,['B'],['B'],{B},0,0,1,1
+Krenko's Buzzcrusher,Artifact Creature — Insect Thopter,4.0,['R'],['R'],{2}{R}{R},1,0,0,1
+"Trostani, Three Whispers",Legendary Creature — Dryad,3.0,"['G', 'W']","['G', 'W']",{G}{G/W}{W},1,0,0,2
+Soul Search,Sorcery,2.0,"['B', 'W']","['B', 'W']",{W}{B},0,0,1,2
+Pyrotechnic Performer,Creature — Lizard Assassin,2.0,['R'],['R'],{1}{R},1,0,0,1
+Undercover Crocodelf,Creature — Elf Crocodile Detective,6.0,"['G', 'U']","['G', 'U']",{4}{G}{U},1,0,0,2
+Forensic Researcher,Creature — Merfolk Detective,3.0,['U'],['U'],{2}{U},1,0,0,1
+Crime Novelist,Creature — Goblin Bard,3.0,['R'],['R'],{2}{R},1,0,0,1
+Anzrag's Rampage,Sorcery,5.0,['R'],['R'],{3}{R}{R},0,0,1,1
+Inside Source,Creature — Human Citizen,3.0,['W'],['W'],{2}{W},1,0,0,1
+Case of the Ransacked Lab,Enchantment — Case,3.0,['U'],['U'],{2}{U},0,0,1,1
+Thundering Falls,Land — Island Mountain,0.0,[],"['R', 'U']",,0,1,0,0
+Cryptex,Artifact,2.0,[],[],{2},0,0,1,0
+Reckless Detective,Creature — Devil Detective,2.0,['R'],['R'],{1}{R},1,0,0,1
+Surveillance Monitor,Creature — Vedalken Detective,4.0,['U'],['U'],{3}{U},1,0,0,1
+"Massacre Girl, Known Killer",Legendary Creature — Human Assassin,4.0,['B'],['B'],{2}{B}{B},1,0,0,1
+Aftermath Analyst,Creature — Elf Detective,2.0,['G'],['G'],{1}{G},1,0,0,1
+Barbed Servitor,Artifact Creature — Construct,4.0,['B'],['B'],{3}{B},1,0,0,1
+"Aurelia, the Law Above",Legendary Creature — Angel,5.0,"['R', 'W']","['R', 'W']",{3}{R}{W},1,0,0,2
+Hide in Plain Sight,Sorcery,4.0,['G'],['G'],{3}{G},0,0,1,1
+The Chase Is On,Instant,3.0,['R'],['R'],{2}{R},0,0,1,1
+No More Lies,Instant,2.0,"['U', 'W']","['U', 'W']",{W}{U},0,0,1,2
+Case File Auditor,Creature — Human Detective,3.0,['W'],['W'],{2}{W},1,0,0,1
+Murder,Instant,3.0,['B'],['B'],{1}{B}{B},0,0,1,1
+Slime Against Humanity,Sorcery,3.0,['G'],['G'],{2}{G},0,0,1,1
+Hunted Bonebrute,Creature — Skeleton Beast,3.0,['B'],['B'],{2}{B},1,0,0,1
+Elegant Parlor,Land — Mountain Plains,0.0,[],"['R', 'W']",,0,1,0,0
+Perimeter Enforcer,Creature — Human Detective,2.0,['W'],['W'],{1}{W},1,0,0,1
+Public Thoroughfare,Land,0.0,[],[],,0,1,0,0
+Gravestone Strider,Artifact Creature — Golem,2.0,[],[],{2},1,0,0,0
+Aurelia's Vindicator,Creature — Angel,4.0,['W'],['W'],{2}{W}{W},1,0,0,1
+Faerie Snoop,Creature — Faerie Detective,3.0,"['B', 'U']","['B', 'U']",{1}{U}{B},1,0,0,2
+Relive the Past,Sorcery,7.0,"['G', 'W']","['G', 'W']",{5}{G}{W},0,0,1,2
+Homicide Investigator,Creature — Human Detective,2.0,['B'],['B'],{1}{B},1,0,0,1
+"Yarus, Roar of the Old Gods",Legendary Creature — Centaur Druid,4.0,"['G', 'R']","['G', 'R']",{2}{R}{G},1,0,0,2
+Torch the Witness,Sorcery,1.0,['R'],['R'],{X}{R},0,0,1,1
+Extract a Confession,Sorcery,2.0,['B'],['B'],{1}{B},0,0,1,1
+Case of the Filched Falcon,Enchantment — Case,1.0,['U'],['U'],{U},0,0,1,1
+Exit Specialist,Creature — Human Detective,2.0,['U'],['U'],{1}{U},1,0,0,1
+Fuss // Bother,Instant // Sorcery,9.0,"['R', 'U', 'W']","['R', 'U', 'W']",{2}{R/W} // {4}{W/U}{W/U},0,0,1,3
+Reasonable Doubt,Instant,2.0,['U'],['U'],{1}{U},0,0,1,1
+Shadowy Backstreet,Land — Plains Swamp,0.0,[],"['B', 'W']",,0,1,0,0
+Jaded Analyst,Creature — Human Detective,2.0,['U'],['U'],{1}{U},1,0,0,1
+Benthic Criminologists,Creature — Merfolk Wizard,5.0,['U'],['U'],{4}{U},1,0,0,1
+Curious Cadaver,Creature — Zombie Detective,4.0,"['B', 'U']","['B', 'U']",{2}{U}{B},1,0,0,2
+Dramatic Accusation,Enchantment — Aura,3.0,['U'],['U'],{2}{U},0,0,1,1
+Fanatical Strength,Instant,2.0,['G'],['G'],{1}{G},0,0,1,1
+Wojek Investigator,Creature — Angel Detective,3.0,['W'],['W'],{2}{W},1,0,0,1
+Shock,Instant,1.0,['R'],['R'],{R},0,0,1,1
+Bite Down on Crime,Sorcery,4.0,['G'],['G'],{3}{G},0,0,1,1
+Case of the Burning Masks,Enchantment — Case,3.0,['R'],['R'],{1}{R}{R},0,0,1,1
+Demand Answers,Instant,2.0,['R'],['R'],{1}{R},0,0,1,1
+Case of the Shattered Pact,Enchantment — Case,2.0,[],[],{2},0,0,1,0
+Illicit Masquerade,Enchantment,4.0,['B'],['B'],{3}{B},0,0,1,1
+Undercity Sewers,Land — Island Swamp,0.0,[],"['B', 'U']",,0,1,0,0
+Blood Spatter Analysis,Enchantment,2.0,"['B', 'R']","['B', 'R']",{B}{R},0,0,1,2
+Detective's Satchel,Artifact,4.0,"['R', 'U']","['R', 'U']",{2}{U}{R},0,0,1,2
+A Killer Among Us,Enchantment,5.0,['G'],['G'],{4}{G},0,0,1,1
+"Tomik, Wielder of Law",Legendary Creature — Human Advisor,3.0,"['B', 'W']","['B', 'W']",{1}{W}{B},1,0,0,2
+Culvert Ambusher,Creature — Wurm Horror,5.0,['G'],['G'],{3}{G}{G},1,0,0,1
+Convenient Target,Enchantment — Aura,1.0,['R'],['R'],{R},0,0,1,1
+Coerced to Kill,Enchantment — Aura,5.0,"['B', 'U']","['B', 'U']",{3}{U}{B},0,0,1,2
+Clandestine Meddler,Creature — Vampire Rogue,3.0,['B'],['B'],{2}{B},1,0,0,1
+Lamplight Phoenix,Creature — Phoenix,3.0,['R'],['R'],{1}{R}{R},1,0,0,1
+Raucous Theater,Land — Swamp Mountain,0.0,[],"['B', 'R']",,0,1,0,0
+Slice from the Shadows,Instant,1.0,['B'],['B'],{X}{B},0,0,1,1
+Expose the Culprit,Instant,2.0,['R'],['R'],{1}{R},0,0,1,1
+Case of the Pilfered Proof,Enchantment — Case,2.0,['W'],['W'],{1}{W},0,0,1,1
+"Lazav, Wearer of Faces",Legendary Creature — Shapeshifter Detective,2.0,"['B', 'U']","['B', 'U']",{U}{B},1,0,0,2
+"Alquist Proft, Master Sleuth",Legendary Creature — Human Detective,3.0,"['U', 'W']","['U', 'W']",{1}{W}{U},1,0,0,2
+"Izoni, Center of the Web",Legendary Creature — Elf Detective,6.0,"['B', 'G']","['B', 'G']",{4}{B}{G},1,0,0,2
+Get a Leg Up,Instant,1.0,['G'],['G'],{G},0,0,1,1
+Harried Dronesmith,Creature — Human Artificer,4.0,['R'],['R'],{3}{R},1,0,0,1
+Unscrupulous Agent,Creature — Elf Detective,2.0,['B'],['B'],{1}{B},1,0,0,1
+Museum Nightwatch,Creature — Centaur Soldier,4.0,['W'],['W'],{3}{W},1,0,0,1
+Concealed Weapon,Artifact — Equipment,2.0,['R'],['R'],{1}{R},0,0,1,1
+Commercial District,Land — Mountain Forest,0.0,[],"['G', 'R']",,0,1,0,0
+Frantic Scapegoat,Creature — Goat,1.0,['R'],['R'],{R},1,0,0,1
+Gadget Technician,Creature — Goblin Artificer,4.0,"['R', 'U']","['R', 'U']",{2}{U}{R},1,0,0,2
+Sumala Sentry,Creature — Elf Archer,2.0,"['G', 'W']","['G', 'W']",{G}{W},1,0,0,2
+Cerebral Confiscation,Sorcery,3.0,['B'],['B'],{2}{B},0,0,1,1
+Fugitive Codebreaker,Creature — Goblin Rogue,2.0,['R'],['R'],{1}{R},1,0,0,1
+Sharp-Eyed Rookie,Creature — Human Detective,2.0,['G'],['G'],{1}{G},1,0,0,1
+Axebane Ferox,Creature — Beast,4.0,['G'],['G'],{2}{G}{G},1,0,0,1
+"Vannifar, Evolved Enigma",Legendary Creature — Elf Ooze Wizard,4.0,"['G', 'U']","['G', 'U']",{2}{G}{U},1,0,0,2
+Tunnel Tipster,Creature — Mole Scout,2.0,['G'],['G'],{1}{G},1,0,0,1
+"Judith, Carnage Connoisseur",Legendary Creature — Human Shaman,5.0,"['B', 'R']","['B', 'R']",{3}{B}{R},1,0,0,2
+Deadly Complication,Sorcery,3.0,"['B', 'R']","['B', 'R']",{1}{B}{R},0,0,1,2
+Tin Street Gossip,Creature — Lizard Advisor,4.0,"['G', 'R']","['G', 'R']",{2}{R}{G},1,0,0,2
+Lightning Helix,Instant,2.0,"['R', 'W']","['R', 'W']",{R}{W},0,0,1,2
+"Teysa, Opulent Oligarch",Legendary Creature — Human Advisor,3.0,"['B', 'W']","['B', 'W']",{1}{W}{B},1,0,0,2
+Felonious Rage,Instant,1.0,['R'],['R'],{R},0,0,1,1
+Hedge Whisperer,Creature — Elf Druid Detective,1.0,['G'],['G'],{G},1,0,0,1
+Analyze the Pollen,Sorcery,1.0,['G'],['G'],{G},0,0,1,1
+Eliminate the Impossible,Instant,2.0,['U'],['U'],{1}{U},0,0,1,1
+On the Job,Instant,4.0,['W'],['W'],{2}{W}{W},0,0,1,1
+Auspicious Arrival,Instant,2.0,['W'],['W'],{1}{W},0,0,1,1
+Sanctuary Wall,Artifact Creature — Wall,2.0,['W'],['W'],{1}{W},1,0,0,1
+Case of the Stashed Skeleton,Enchantment — Case,2.0,['B'],['B'],{1}{B},0,0,1,1
+Undergrowth Recon,Enchantment,3.0,['G'],['G'],{1}{G}{G},0,0,1,1
+Slimy Dualleech,Creature — Leech,4.0,['B'],['B'],{3}{B},1,0,0,1
+No Witnesses,Sorcery,4.0,['W'],['W'],{2}{W}{W},0,0,1,1
+Presumed Dead,Instant,2.0,['B'],['B'],{1}{B},0,0,1,1
+Burden of Proof,Enchantment — Aura,2.0,['U'],['U'],{1}{U},0,0,1,1
+"Ezrim, Agency Chief",Legendary Creature — Archon Detective,5.0,"['U', 'W']","['U', 'W']",{1}{W}{W}{U}{U},1,0,0,2
+Fae Flight,Enchantment — Aura,2.0,['U'],['U'],{1}{U},0,0,1,1
+Sanitation Automaton,Artifact Creature — Construct,2.0,[],[],{2},1,0,0,0
+Hedge Maze,Land — Forest Island,0.0,[],"['G', 'U']",,0,1,0,0
+Haazda Vigilante,Creature — Giant Soldier,5.0,['W'],['W'],{4}{W},1,0,0,1
+Rune-Brand Juggler,Creature — Human Shaman,2.0,"['B', 'R']","['B', 'R']",{B}{R},1,0,0,2
+"Anzrag, the Quake-Mole",Legendary Creature — Mole God,4.0,"['G', 'R']","['G', 'R']",{2}{R}{G},1,0,0,2
+Mountain,Basic Land — Mountain,0.0,[],['R'],,0,1,0,0
+Expedited Inheritance,Enchantment,2.0,['R'],['R'],{R}{R},0,0,1,1
+Swamp,Basic Land — Swamp,0.0,[],['B'],,0,1,0,0
+"Krenko, Baron of Tin Street",Legendary Creature — Goblin,3.0,['R'],['R'],{2}{R},1,0,0,1
+"Agrus Kos, Spirit of Justice",Legendary Creature — Spirit Detective,4.0,"['R', 'W']","['R', 'W']",{2}{R}{W},1,0,0,2
+Reenact the Crime,Instant,4.0,['U'],['U'],{1}{U}{U}{U},0,0,1,1
+Connecting the Dots,Enchantment,2.0,['R'],['R'],{1}{R},0,0,1,1
+Plains,Basic Land — Plains,0.0,[],['W'],,0,1,0,0
+Curious Inquiry,Enchantment — Aura,1.0,['U'],['U'],{U},0,0,1,1
+Deduce,Instant,2.0,['U'],['U'],{1}{U},0,0,1,1
+Candlestick,Artifact — Clue Equipment,1.0,['U'],['U'],{U},0,0,1,1
+Flourishing Bloom-Kin,Creature — Plant Elemental,2.0,['G'],['G'],{1}{G},1,0,0,1
+Hustle // Bustle,Instant // Sorcery,7.0,"['G', 'R', 'U']","['G', 'R', 'U']",{U/R} // {4}{R/G}{R/G},0,0,1,3
+Break Out,Sorcery,2.0,"['G', 'R']","['G', 'R']",{R}{G},0,0,1,2
+Goblin Maskmaker,Creature — Goblin Citizen,1.0,['R'],['R'],{R},1,0,0,1
+Doorkeeper Thrull,Creature — Thrull,2.0,['W'],['W'],{1}{W},1,0,0,1
+Lost in the Maze,Enchantment,2.0,['U'],['U'],{X}{U}{U},0,0,1,1
+Unyielding Gatekeeper,Creature — Elephant Cleric,2.0,['W'],['W'],{1}{W},1,0,0,1
+Galvanize,Instant,2.0,['R'],['R'],{1}{R},0,0,1,1
+Meticulous Archive,Land — Plains Island,0.0,[],"['U', 'W']",,0,1,0,0
+Vitu-Ghazi Inspector,Creature — Elf Detective,2.0,['G'],['G'],{1}{G},1,0,0,1
+Rope,Artifact — Clue Equipment,1.0,['G'],['G'],{G},0,0,1,1
+Gearbane Orangutan,Creature — Ape,3.0,['R'],['R'],{2}{R},1,0,0,1
+Island,Basic Land — Island,0.0,[],['U'],,0,1,0,0
+Rakish Scoundrel,Creature — Elf Rogue,4.0,"['B', 'G']","['B', 'G']",{2}{B}{G},1,0,0,2
+Bubble Smuggler,Creature — Octopus Fish,2.0,['U'],['U'],{1}{U},1,0,0,1
+Steamcore Scholar,Creature — Weird Detective,3.0,['U'],['U'],{2}{U},1,0,0,1
+Persuasive Interrogators,Creature — Gorgon Detective,6.0,['B'],['B'],{4}{B}{B},1,0,0,1
+Red Herring,Artifact Creature — Clue Fish,2.0,['R'],['R'],{1}{R},1,0,0,1
+Forest,Basic Land — Forest,0.0,[],['G'],,0,1,0,0
+Thinking Cap,Artifact — Equipment,1.0,[],[],{1},0,0,1,0
+"Rakdos, Patron of Chaos",Legendary Creature — Demon,6.0,"['B', 'R']","['B', 'R']",{4}{B}{R},1,0,0,2
+Pompous Gadabout,Creature — Human Citizen,3.0,['G'],['G'],{2}{G},1,0,0,1
+Suspicious Detonation,Sorcery,5.0,['R'],['R'],{4}{R},0,0,1,1
+Soul Enervation,Enchantment,4.0,['B'],['B'],{3}{B},0,0,1,1
+Furtive Courier,Creature — Merfolk Advisor,3.0,['U'],['U'],{2}{U},1,0,0,1
+The Pride of Hull Clade,Legendary Creature — Crocodile Elk Turtle,11.0,['G'],"['G', 'U']",{10}{G},1,0,0,1
+Not on My Watch,Instant,2.0,['W'],['W'],{1}{W},0,0,1,1
+Magnetic Snuffler,Artifact Creature — Construct,5.0,[],[],{5},1,0,0,0
+Repulsive Mutation,Instant,2.0,"['G', 'U']","['G', 'U']",{X}{G}{U},0,0,1,2
+Make Your Move,Instant,3.0,['W'],['W'],{2}{W},0,0,1,1
+Branch of Vitu-Ghazi,Land,0.0,[],[],,0,1,0,0
+Wispdrinker Vampire,Creature — Vampire Rogue,4.0,"['B', 'W']","['B', 'W']",{2}{W}{B},1,0,0,2
+Unauthorized Exit,Instant,2.0,['U'],['U'],{1}{U},0,0,1,1
+Sample Collector,Creature — Troll Detective,3.0,['G'],['G'],{2}{G},1,0,0,1
+Karlov Watchdog,Creature — Dog,4.0,['W'],['W'],{3}{W},1,0,0,1
+Vengeful Creeper,Creature — Plant Elemental,5.0,['G'],['G'],{4}{G},1,0,0,1
+Kylox's Voltstrider,Artifact — Vehicle,3.0,"['R', 'U']","['R', 'U']",{1}{U}{R},0,0,1,2
+Treacherous Greed,Instant,3.0,"['B', 'W']","['B', 'W']",{1}{W}{B},0,0,1,2
+Tenth District Hero,Creature — Human,2.0,['W'],['W'],{1}{W},1,0,0,1
+"Kaya, Spirits' Justice",Legendary Planeswalker — Kaya,4.0,"['B', 'W']","['B', 'W']",{2}{W}{B},0,0,1,2
+Person of Interest,Creature — Human Rogue,4.0,['R'],['R'],{3}{R},1,0,0,1
+Doppelgang,Sorcery,2.0,"['G', 'U']","['G', 'U']",{X}{X}{X}{G}{U},0,0,1,2
+Buried in the Garden,Enchantment — Aura,4.0,"['G', 'W']","['G', 'W']",{2}{G}{W},0,0,1,2
+Agency Outfitter,Creature — Sphinx Detective,6.0,['U'],['U'],{4}{U}{U},1,0,0,1
+Rubblebelt Maverick,Creature — Human Detective,1.0,['G'],['G'],{G},1,0,0,1
+Festerleech,Creature — Zombie Leech,1.0,['B'],['B'],{B},1,0,0,1
+Push // Pull,Sorcery // Sorcery,8.0,"['B', 'R', 'W']","['B', 'R', 'W']",{1}{W/B} // {4}{B/R}{B/R},0,0,1,3
+Lead Pipe,Artifact — Clue Equipment,1.0,['B'],['B'],{B},0,0,1,1
+Greenbelt Radical,Creature — Centaur Citizen,4.0,['G'],['G'],{3}{G},1,0,0,1
+Outrageous Robbery,Instant,2.0,['B'],['B'],{X}{B}{B},0,0,1,1
+Hard-Hitting Question,Sorcery,1.0,['G'],['G'],{G},0,0,1,1
+Defenestrated Phantom,Creature — Spirit,6.0,['W'],['W'],{4}{W}{W},1,0,0,1
+Audience with Trostani,Sorcery,3.0,['G'],['G'],{2}{G},0,0,1,1
+Hotshot Investigators,Creature — Vedalken Detective,6.0,['U'],['U'],{5}{U},1,0,0,1
+Snarling Gorehound,Creature — Dog,1.0,['B'],['B'],{B},1,0,0,1
+Nervous Gardener,Creature — Dryad,2.0,['G'],['G'],{1}{G},1,0,0,1
+Escape Tunnel,Land,0.0,[],[],,0,1,0,0
+Caught Red-Handed,Instant,5.0,['R'],['R'],{4}{R},0,0,1,1
+Griffnaut Tracker,Creature — Human Detective,4.0,['W'],['W'],{3}{W},1,0,0,1
+Forensic Gadgeteer,Creature — Vedalken Artificer Detective,3.0,['U'],['U'],{2}{U},1,0,0,1
+Living Conundrum,Creature — Elemental,5.0,['U'],['U'],{4}{U},1,0,0,1
+Sanguine Savior,Creature — Vampire Cleric,3.0,"['B', 'W']","['B', 'W']",{1}{W}{B},1,0,0,2
+Case of the Trampled Garden,Enchantment — Case,3.0,['G'],['G'],{2}{G},0,0,1,1
+Riftburst Hellion,Creature — Hellion,7.0,"['G', 'R']","['G', 'R']",{5}{R}{G},1,0,0,2
+Vengeful Tracker,Creature — Human Detective,2.0,['R'],['R'],{1}{R},1,0,0,1
+Proft's Eidetic Memory,Legendary Enchantment,2.0,['U'],['U'],{1}{U},0,0,1,1
+Cornered Crook,Creature — Lizard Warrior,5.0,['R'],['R'],{4}{R},1,0,0,1
+Officious Interrogation,Instant,2.0,"['U', 'W']","['U', 'W']",{W}{U},0,0,1,2
+Undercity Eliminator,Creature — Gorgon Assassin,5.0,['B'],['B'],{3}{B}{B},1,0,0,1
+Polygraph Orb,Artifact,5.0,['B'],['B'],{4}{B},0,0,1,1
+Dog Walker,Creature — Human Citizen,2.0,"['R', 'W']","['R', 'W']",{R}{W},1,0,0,2
+Out Cold,Instant,4.0,['U'],['U'],{3}{U},0,0,1,1
+Macabre Reconstruction,Sorcery,4.0,['B'],['B'],{3}{B},0,0,1,1
+Case of the Uneaten Feast,Enchantment — Case,1.0,['W'],['W'],{W},0,0,1,1
+Projektor Inspector,Creature — Human Detective,3.0,['U'],['U'],{2}{U},1,0,0,1
+Essence of Antiquity,Artifact Creature — Golem,5.0,['W'],['W'],{3}{W}{W},1,0,0,1
+It Doesn't Add Up,Instant,5.0,['B'],['B'],{3}{B}{B},0,0,1,1
+Meddling Youths,Creature — Human Detective,5.0,"['R', 'W']","['R', 'W']",{3}{R}{W},1,0,0,2
+Forum Familiar,Creature — Cat,1.0,['W'],['W'],{W},1,0,0,1
+Long Goodbye,Instant,2.0,['B'],['B'],{1}{B},0,0,1,1
+Warleader's Call,Enchantment,3.0,"['R', 'W']","['R', 'W']",{1}{R}{W},0,0,1,2
+Chalk Outline,Enchantment,4.0,['G'],['G'],{3}{G},0,0,1,1
+Knife,Artifact — Clue Equipment,1.0,['R'],['R'],{R},0,0,1,1
+Private Eye,Creature — Homunculus Detective,3.0,"['U', 'W']","['U', 'W']",{1}{W}{U},1,0,0,2
+Bolrac-Clan Basher,Creature — Cyclops Warrior,6.0,['R'],['R'],{4}{R}{R},1,0,0,1
+Case of the Crimson Pulse,Enchantment — Case,3.0,['R'],['R'],{2}{R},0,0,1,1
+Loxodon Eavesdropper,Creature — Elephant Detective,4.0,['G'],['G'],{3}{G},1,0,0,1
+Absolving Lammasu,Creature — Lammasu,5.0,['W'],['W'],{4}{W},1,0,0,1
+Intrude on the Mind,Instant,5.0,['U'],['U'],{3}{U}{U},0,0,1,1
+Leyline of the Guildpact,Enchantment,4.0,"['B', 'G', 'R', 'U', 'W']","['B', 'G', 'R', 'U', 'W']",{G/W}{G/U}{B/G}{R/G},0,0,1,5
+"Voja, Jaws of the Conclave",Legendary Creature — Wolf,5.0,"['G', 'R', 'W']","['G', 'R', 'W']",{2}{R}{G}{W},1,0,0,3
+Airtight Alibi,Enchantment — Aura,3.0,['G'],['G'],{2}{G},0,0,1,1
+Seasoned Consultant,Creature — Human Detective,2.0,['W'],['W'],{1}{W},1,0,0,1
+Flotsam // Jetsam,Instant // Sorcery,8.0,"['B', 'G', 'U']","['B', 'G', 'U']",{1}{G/U} // {4}{U/B}{U/B},0,0,1,3
+Lush Portico,Land — Forest Plains,0.0,[],"['G', 'W']",,0,1,0,0
+Wrench,Artifact — Clue Equipment,1.0,['W'],['W'],{W},0,0,1,1
+"Kellan, Inquisitive Prodigy // Tail the Suspect",Legendary Creature — Human Faerie Detective // Sorcery — Adventure,4.0,"['G', 'U']","['G', 'U']",{2}{G}{U} // {G}{U},1,0,0,2
+Magnifying Glass,Artifact,3.0,[],[],{3},0,0,1,0
+Assemble the Players,Enchantment,2.0,['W'],['W'],{1}{W},0,0,1,1
+Glint Weaver,Creature — Spider,7.0,['G'],['G'],{5}{G}{G},1,0,0,1
+Cease // Desist,Instant // Sorcery,8.0,"['B', 'G', 'W']","['B', 'G', 'W']",{1}{B/G} // {4}{G/W}{G/W},0,0,1,3
+Crowd-Control Warden,Creature — Centaur Soldier,5.0,"['G', 'W']","['G', 'W']",{3}{G}{W},1,0,0,2
+Nightdrinker Moroii,Creature — Vampire,4.0,['B'],['B'],{3}{B},1,0,0,1
+Urgent Necropsy,Instant,4.0,"['B', 'G']","['B', 'G']",{2}{B}{G},0,0,1,2
+Worldsoul's Rage,Sorcery,2.0,"['G', 'R']","['G', 'R']",{X}{R}{G},0,0,1,2
+Agency Coroner,Creature — Ogre Cleric,5.0,['B'],['B'],{4}{B},1,0,0,1
+Assassin's Trophy,Instant,2.0,"['B', 'G']","['B', 'G']",{B}{G},0,0,1,2
+Granite Witness,Artifact Creature — Gargoyle Detective,4.0,"['U', 'W']","['U', 'W']",{2}{W}{U},1,0,0,2
+Marketwatch Phantom,Creature — Spirit Detective,2.0,['W'],['W'],{1}{W},1,0,0,1
+Crimestopper Sprite,Creature — Faerie Detective,3.0,['U'],['U'],{2}{U},1,0,0,1
+Leering Onlooker,Creature — Vampire,2.0,['B'],['B'],{1}{B},1,0,0,1
+Scene of the Crime,Artifact Land — Clue,0.0,[],[],,0,1,0,0
+Makeshift Binding,Enchantment,3.0,['W'],['W'],{2}{W},0,0,1,1
+Behind the Mask,Instant,1.0,['U'],['U'],{U},0,0,1,1
+Mistway Spy,Creature — Merfolk Detective,1.0,['U'],['U'],{U},1,0,0,1
+Call a Surprise Witness,Sorcery,2.0,['W'],['W'],{1}{W},0,0,1,1
+Alley Assailant,Creature — Vampire Rogue,3.0,['B'],['B'],{2}{B},1,0,0,1
+Cold Case Cracker,Creature — Spirit Detective,4.0,['U'],['U'],{3}{U},1,0,0,1
+Offender at Large,Creature — Giant Rogue,5.0,['R'],['R'],{4}{R},1,0,0,1
+They Went This Way,Sorcery,3.0,['G'],['G'],{2}{G},0,0,1,1
+Evidence Examiner,Creature — Merfolk Detective,2.0,"['G', 'U']","['G', 'U']",{G}{U},1,0,0,2
+Pick Your Poison,Sorcery,1.0,['G'],['G'],{G},0,0,1,1
+Krovod Haunch,Artifact — Food Equipment,1.0,['W'],['W'],{W},0,0,1,1
+Rubblebelt Braggart,Creature — Lizard Warrior,5.0,['R'],['R'],{4}{R},1,0,0,1
+Basilica Stalker,Creature — Vampire Detective,6.0,['B'],['B'],{5}{B},1,0,0,1

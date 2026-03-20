@@ -11,9 +11,10 @@ from plotly.subplots import make_subplots
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(PROJECT_ROOT / "src"))
+sys.path.insert(0, str(PROJECT_ROOT / "app"))
 
-from data_loader import load_or_generate_game_data
-from features import build_features, FEATURE_COLUMNS
+from app_utils import load_game_data, load_card_stats, load_features
+from features import FEATURE_COLUMNS
 
 st.set_page_config(page_title="Data Explorer", page_icon="📊", layout="wide")
 st.title("📊 Data Explorer")
@@ -21,16 +22,10 @@ st.title("📊 Data Explorer")
 
 @st.cache_data
 def load_data():
-    game_data, card_stats, card_meta = load_or_generate_game_data()
-    features_path = PROJECT_ROOT / "data" / "processed" / "features_MKM.csv"
-    if features_path.exists():
-        feature_df = pd.read_csv(features_path)
-    else:
-        feature_df = build_features(game_data, card_stats, card_meta)
-    return game_data, card_stats, card_meta, feature_df
+    return load_game_data(), load_card_stats(), load_features()
 
 
-game_data, card_stats, card_meta, feature_df = load_data()
+game_data, card_stats, feature_df = load_data()
 
 # --- Dataset Overview ---
 st.header("Dataset Overview")

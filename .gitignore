@@ -2,10 +2,9 @@ __pycache__/
 *.pyc
 *.pyo
 .ipynb_checkpoints/
-data/raw/
-data/processed/
-models/*.pkl
-models/*.json
 *.egg-info/
 .env
 .venv/
+
+# Keep the large Scryfall bulk data out of git
+data/raw/scryfall_default_cards.json

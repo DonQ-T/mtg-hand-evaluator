@@ -1,20 +1,21 @@
 """Interactive Hand Evaluator — pick 7 cards and get predictions from each model."""
 
 import json
-import pickle
 import sys
 from pathlib import Path
 
 import streamlit as st
 import pandas as pd
 import numpy as np
+import plotly.express as px
 import requests
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
 MODELS_DIR = PROJECT_ROOT / "models"
 sys.path.insert(0, str(PROJECT_ROOT / "src"))
+sys.path.insert(0, str(PROJECT_ROOT / "app"))
 
-from data_loader import load_or_generate_game_data
+from app_utils import load_card_stats, load_card_meta, load_models as _load_models
 from features import compute_hand_features, FEATURE_COLUMNS
 
 st.set_page_config(page_title="Hand Evaluator", page_icon="🃏", layout="wide")
@@ -24,25 +25,12 @@ st.markdown("Select 7 cards to form an opening hand and see how each model evalu
 
 @st.cache_data
 def load_data():
-    _, card_stats, card_meta = load_or_generate_game_data()
-    return card_stats, card_meta
+    return load_card_stats(), load_card_meta()
 
 
 @st.cache_resource
-def load_models():
-    models = {}
-    model_files = {
-        "Logistic Regression": "logistic_regression.pkl",
-        "Random Forest": "random_forest.pkl",
-        "XGBoost": "xgboost.pkl",
-        "Neural Network": "neural_net.pkl",
-    }
-    for name, filename in model_files.items():
-        path = MODELS_DIR / filename
-        if path.exists():
-            with open(path, "rb") as f:
-                models[name] = pickle.load(f)
-    return models
+def load_cached_models():
+    return _load_models()
 
 
 @st.cache_data
@@ -66,7 +54,7 @@ def get_card_image_url(card_name: str) -> str:
 
 
 card_stats, card_meta = load_data()
-models = load_models()
+models = load_cached_models()
 
 if not models:
     st.warning("No trained models found. Run `python src/train.py` first.")
@@ -135,7 +123,6 @@ if len(selected_cards) == 7:
     for i, (name, prob) in enumerate(predictions.items()):
         with pred_cols[i]:
             if prob is not None:
-                color = "🟢" if prob > 0.55 else "🔴" if prob < 0.45 else "🟡"
                 st.metric(
                     label=name,
                     value=f"{prob:.1%}",
@@ -150,7 +137,6 @@ if len(selected_cards) == 7:
             {"Model": k, "Win Probability": v}
             for k, v in predictions.items() if v is not None
         ])
-        import plotly.express as px
         fig = px.bar(
             pred_df, x="Model", y="Win Probability",
             color="Win Probability",
