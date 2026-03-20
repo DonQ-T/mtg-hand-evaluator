@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+data/raw/
+data/processed/
+models/*.pkl
+models/*.json
+*.egg-info/
+.env
+.venv/
